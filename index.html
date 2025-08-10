@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Case Converter</h1>
+    <textarea id="inputText" cols="30" rows="10" placeholder="Enter your text here...."></textarea>
+    <select id="caseOption">
+      <option value="lowercase">Lowercase</option>
+      <option value="uppercase">Uppercase</option>
+      <option value="titlecase">Titlecase</option>
+      <option value="camelcase">CamelCase</option>
+      <option value="snakecase">Snake case</option>
+      <option value="pascalcase">PascalCase</option>
+      <option value="sentencecase">Sentence case</option>
+      <option value="alternatingcase">Alternating case</option>
+      <option value="togglecase">Toggle case</option> 
+      <option value="swapcase">Swap case</option>
+      <option value="reversecase">Reverse case</option>
+      <option value="numericcase">Numeric case</option>
+      <option value="numericstringcase">Numeric string case</option>
+      <option value="punctuationcase">Punctuation case</option>
+      <option value="whitespacecase">Whitespace case</option>
+      <option value="trimcase">Trim case</option>
+      <option value="symbolscase">Symbols case</option>
+      <option value="controlcase">Control case</option>
+      <option value="emojicase">Emoji case</option>
+      <option value="hexcase">Hex case</option>
+      <option value="rgbcase">Rgb case</option>
+      <option value="rgbacase">Rgba case</option>
+      <option value="hslcase">Hsl case</option>
+      <option value="hslacase">Hsla case</option>
+      <option value="emojiunicodecase">Emoji & Unicode case</option>
+    </select>
+    <button onclick="convertText()">Convert</button>
+    <textarea id="outputText" cols="30" rows="10" placeholder="Your converted text will appear here...."></textarea>
+    <button onclick="copyText()">Copy</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
